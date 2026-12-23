@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="StatIconGaugeView">
+        <attr name="statIcon" format="reference" />
+        <attr name="statProgress" format="integer" />
+    </declare-styleable>
+</resources>

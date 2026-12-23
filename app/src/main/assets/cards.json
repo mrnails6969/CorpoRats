@@ -1,0 +1,2543 @@
+[
+  {
+    "id": "c1",
+    "author": "Финансист Йен Франклин",
+    "text": "Отдел R&D тратит СЛИШКОМ много денег на их мутные идеи и разработки! С ними нужно что-то сделать! Бюджет сократить, ну, или уволить!",
+    "leftText": "Ограничить R&D",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": 20,
+      "team": -15,
+      "security": 0,
+      "boardofdirectors": -5
+    },
+    "rightText": "Отстоять R&D",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": -20,
+      "team": 15,
+      "security": 5,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c2",
+    "author": "Коммандор Кабуто",
+    "text": "Мы нашли пару наёмников пытавшихся залезть к нам на склад, на их телах были обнаружены чипы с приказами от GI Tech. Ваши действия?.",
+    "leftText": "Выйти с публичным заявлением о том, что это были простые домушники.",
+    "leftDelta": {
+      "reputation": -10,
+      "budget": 5,
+      "team": 0,
+      "security": -20,
+      "boardofdirectors": -10
+    },
+    "rightText": "Раскрыть план корпов соперников и выставить бойцов для контр-действий.",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": -15,
+      "team": -5,
+      "security": 25,
+      "boardofdirectors": 15
+    }
+  },
+  {
+    "id": "c3",
+    "author": "Главный Инженер Николо",
+    "text": "Нам нужно время на завершения разработки нового шасси \"GCC - Огр\", прошу вас, дайте нам всего 3 дня!",
+    "leftText": "Дать 3 дня.",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": -20,
+      "team": 15,
+      "security": 10,
+      "boardofdirectors": 5
+    },
+    "rightText": "Время - деньги. Мой ответ - нет.",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": 10,
+      "team": -20,
+      "security": -15,
+      "boardofdirectors": -10
+    }
+  },
+  {
+    "id": "c4",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Нам нужен бюджет на то, чтобы прикрыть кое-какую ошибку со стороны солдат корпорации.",
+    "leftText": "Выделить бюджет, наказать солдат.",
+    "leftDelta": {
+      "reputation": 15,
+      "budget": -20,
+      "team": 15,
+      "security": -10,
+      "boardofdirectors": 5
+    },
+    "rightText": "Они сделали что могли, используйте тот бюджет который вам выделили.",
+    "rightDelta": {
+      "reputation": -10,
+      "budget": 10,
+      "team": -20,
+      "security": 15,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c5",
+    "author": "Директор Ода Мацуёши",
+    "text": "Мне нужен человек которому я могу доверять, согласен стать таким? От тебя требуется шпионить за другими директорами.",
+    "leftText": "Согласиться.",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": 10,
+      "team": 5,
+      "security": 5,
+      "boardofdirectors": 30
+    },
+    "rightText": "Отказаться.",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": 0,
+      "team": 0,
+      "security": 0,
+      "boardofdirectors": -50
+    }
+  },
+  {
+    "id": "c6",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "В закрытом дата-центре нашли неавторизованный доступ. Мы можем мгновенно вырубить внешние шлюзы, но встанут сервисы клиентов.",
+    "leftText": "Отключить шлюзы немедленно.",
+    "leftDelta": {
+      "reputation": -15,
+      "budget": -10,
+      "team": 0,
+      "security": 25,
+      "boardofdirectors": 0
+    },
+    "rightText": "Оставить доступ открытым и тихо выследить взломщика.",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": 5,
+      "team": 0,
+      "security": -25,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c7",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Инженеры работают сверхурочные часы из-за релиза, даже стимуляторы не помогают. Они пытаются привлечь сторонние рекламные комании и профсоюзы.",
+    "leftText": "Выплатить бонусы и дать отдых.",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -20,
+      "team": 30,
+      "security": 0,
+      "boardofdirectors": -5
+    },
+    "rightText": "Напомнить про KPI, ввести 24 часовые смены.",
+    "rightDelta": {
+      "reputation": -10,
+      "budget": 10,
+      "team": -25,
+      "security": -5,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c8",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Нам выдвинули обвинение в краже патента. Стоит ли нам просто заплатить штраф или судиться?.",
+    "leftText": "Заплатить штраф и делу конец.",
+    "leftDelta": {
+      "reputation": -10,
+      "budget": -40,
+      "team": 0,
+      "security": 0,
+      "boardofdirectors": 10
+    },
+    "rightText": "Пойти в суд и отстаивать позицию до конца.",
+    "rightDelta": {
+      "reputation": 20,
+      "budget": -30,
+      "team": 0,
+      "security": 0,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c9",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "Грузовой конвой застрял на границе из-за новой таможенной пошлины. Но мы можем привлечь к работе наёмных кочевников.",
+    "leftText": "Наймите кочевников.",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": -15,
+      "team": 5,
+      "security": -15,
+      "boardofdirectors": -15
+    },
+    "rightText": "Оформить документы официально и ждать.",
+    "rightDelta": {
+      "reputation": 10,
+      "budget": 0,
+      "team": 0,
+      "security": 5,
+      "boardofdirectors": 0
+    }
+  },
+  {
+    "id": "c10",
+    "author": "Фиксер Амадей",
+    "text": "Мои ребята кой-чего узнали о ваших конкурентах, чип со строками ваш. Услуга за услугу.",
+    "leftText": "Хорошо, крейды ваши.",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": -15,
+      "team": 5,
+      "security": 10,
+      "boardofdirectors": -10
+    },
+    "rightText": "Ну уж нет, с наёмниками мы не пашем.",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": 10,
+      "team": 0,
+      "security": -10,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c11",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы за равные права! Долой корпоратский гнёт! Докажите, что вы ДЕЙСТВИТЕЛЬНО заботитесь о ваших рабочих и клиентах!.",
+    "leftText": "Официально заявляю от лица исполнительного директора - наши условия ЛУЧШИЕ!.",
+    "leftDelta": {
+      "reputation": 35,
+      "budget": -40,
+      "team": 20,
+      "security": 15,
+      "boardofdirectors": -20
+    },
+    "rightText": "Я отказываюсь давать какие-либо официальные заявления, особенно случайным протестующим.",
+    "rightDelta": {
+      "reputation": -30,
+      "budget": 0,
+      "team": -5,
+      "security": 0,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c12",
+    "author": "Финансист Йен Франклин",
+    "text": "Аудиторы требуют отчёт по теневому счёту. Если покажем всё как есть — прилетит штраф, если скроем — закроем дыру за счёт премии топов.",
+    "leftText": "Показать отчёт и заплатить штраф.",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -25,
+      "team": 0,
+      "security": 5,
+      "boardofdirectors": -15
+    },
+    "rightText": "Скрыть проводку и урезать бонусы руководства.",
+    "rightDelta": {
+      "reputation": -10,
+      "budget": 15,
+      "team": -10,
+      "security": -10,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c13",
+    "author": "Коммандор Кабуто",
+    "text": "В нижних секторах завелись диверсанты — режут кабели. Могу отправить штурмовой отряд без опознавательных знаков.",
+    "leftText": "Отправить отряд без знаков отличия.",
+    "leftDelta": {
+      "reputation": -15,
+      "budget": -15,
+      "team": -5,
+      "security": 25,
+      "boardofdirectors": 5
+    },
+    "rightText": "Усилить патрули и не обострять конфликт.",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": -10,
+      "team": 5,
+      "security": -10,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c14",
+    "author": "Главный Инженер Николо",
+    "text": "Прототип «GCC - Огр» выдаёт перегрев на пике нагрузки. Либо ставим ограничитель мощности, либо гоняем на пределе.",
+    "leftText": "Поставить ограничитель мощности.",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": 5,
+      "team": 5,
+      "security": 15,
+      "boardofdirectors": -10
+    },
+    "rightText": "Снять лимит и выжать максимум из железа.",
+    "rightDelta": {
+      "reputation": 10,
+      "budget": -15,
+      "team": -15,
+      "security": -20,
+      "boardofdirectors": 15
+    }
+  },
+  {
+    "id": "c15",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "В сеть утекли черновики нашего нового контракта. Можем выдать это за «утечку от конкурентов» и перехватить повестку.",
+    "leftText": "Раскрутить версию про диверсию конкурентов.",
+    "leftDelta": {
+      "reputation": 15,
+      "budget": -10,
+      "team": 0,
+      "security": -10,
+      "boardofdirectors": 10
+    },
+    "rightText": "Признать утечку и залатать процессы.",
+    "rightDelta": {
+      "reputation": -10,
+      "budget": -10,
+      "team": 10,
+      "security": 15,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c16",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет директоров недоволен темпом роста. Поддержишь мою кандидатуру на перераспределение кресел — получишь карт-бланш.",
+    "leftText": "Поддержать Оду в перестановках.",
+    "leftDelta": {
+      "reputation": -10,
+      "budget": 10,
+      "team": -10,
+      "security": 5,
+      "boardofdirectors": 25
+    },
+    "rightText": "Сохранить нейтралитет и не лезть в интриги.",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": 0,
+      "team": 5,
+      "security": 0,
+      "boardofdirectors": -20
+    }
+  },
+  {
+    "id": "c17",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Мы нашли крота в одном из отделов, но он уже слил часть телеметрии. Берём в разработку или используем как дезинформатора?",
+    "leftText": "Задержать и провести внутреннюю проверку.",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -10,
+      "team": -15,
+      "security": 20,
+      "boardofdirectors": 5
+    },
+    "rightText": "Скармливать ему фальшивые данные.",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": 5,
+      "team": 0,
+      "security": -15,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c18",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Лучшие специалисты уходят к соседям из-за выгорания. Введём гибридный график и менторство или ужесточим контракты?",
+    "leftText": "Ввести гибкий график и поддержку.",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -15,
+      "team": 25,
+      "security": -5,
+      "boardofdirectors": -10
+    },
+    "rightText": "Прописать жёсткие штрафы за досрочный уход.",
+    "rightDelta": {
+      "reputation": -15,
+      "budget": 10,
+      "team": -25,
+      "security": 10,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c19",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Регулятор грозит приостановкой лицензии из-за спорного пункта в соглашении с клиентами. Переписываем договор заранее?",
+    "leftText": "Срочно обновить условия и уведомить регулятор.",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -20,
+      "team": -5,
+      "security": 15,
+      "boardofdirectors": -10
+    },
+    "rightText": "Стоять на своём и тянуть до проверки.",
+    "rightDelta": {
+      "reputation": -15,
+      "budget": 10,
+      "team": 0,
+      "security": -15,
+      "boardofdirectors": 10
+    }
+  },
+  {
+    "id": "c20",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "На складе пересортица перед крупной отгрузкой. Можем нанять ночную смену грузчиков за двойной тариф.",
+    "leftText": "Нанять ночную смену за двойную оплату.",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -20,
+      "team": 10,
+      "security": 5,
+      "boardofdirectors": -5
+    },
+    "rightText": "Отложить часть отгрузки на следующую неделю.",
+    "rightDelta": {
+      "reputation": -10,
+      "budget": 10,
+      "team": -10,
+      "security": 0,
+      "boardofdirectors": -10
+    }
+  },
+  {
+    "id": "c21",
+    "author": "Фиксер Амадей",
+    "text": "У меня есть доступ к закрытым логам GI Tech за прошлый месяц. Цена кусается, но козырь на руках мощный.",
+    "leftText": "Выкупить логи у Амадея.",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -25,
+      "team": 0,
+      "security": 20,
+      "boardofdirectors": 10
+    },
+    "rightText": "Не связываться с серыми базами.",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": 10,
+      "team": 0,
+      "security": -10,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c22",
+    "author": "Финансист Йен Франклин",
+    "text": "Квартальный аудит выявил расхождение в буферном фонде. Перекроем дыру из операционного кэша или спишем как курсовую разницу?",
+    "leftText": "Списать на курсовую разницу",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": 9,
+      "team": 0,
+      "security": -7,
+      "boardofdirectors": -8
+    },
+    "rightText": "Покрыть из кэша",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": -13,
+      "team": -2,
+      "security": 3,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c23",
+    "author": "Коммандор Кабуто",
+    "text": "Охрана докладывает о подозрительной активности у северных ворот. Усилим ночной патруль или поставим автоматические турели?",
+    "leftText": "Усилить ночной патруль",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -8,
+      "team": 4,
+      "security": 9,
+      "boardofdirectors": 0
+    },
+    "rightText": "Поставить турели",
+    "rightDelta": {
+      "reputation": -8,
+      "budget": -14,
+      "team": -5,
+      "security": 16,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c24",
+    "author": "Главный Инженер Николо",
+    "text": "Ядро старой платформы трещит под нагрузкой. Перепишем слой очередей сейчас или дотянем до большого релиза?",
+    "leftText": "Переписать очереди сейчас",
+    "leftDelta": {
+      "reputation": -2,
+      "budget": -9,
+      "team": -11,
+      "security": 8,
+      "boardofdirectors": -4
+    },
+    "rightText": "Тянуть до релиза",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": 6,
+      "team": 4,
+      "security": -12,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c25",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Деловые издания просят эксклюзивное интервью о нашей стратегии. Дадим честный разбор или мягкий пиар-текст?",
+    "leftText": "Честный разбор стратегии",
+    "leftDelta": {
+      "reputation": 13,
+      "budget": -3,
+      "team": 5,
+      "security": -6,
+      "boardofdirectors": -9
+    },
+    "rightText": "Мягкий пиар-текст",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": -4,
+      "team": -2,
+      "security": 2,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c26",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет требует ускорить возврат инвестиций. Сократим длинные R&D-проекты или поднимем цены на корпоративные тарифы?",
+    "leftText": "Сократить R&D-проекты",
+    "leftDelta": {
+      "reputation": -7,
+      "budget": 11,
+      "team": -10,
+      "security": 0,
+      "boardofdirectors": 12
+    },
+    "rightText": "Поднять цены тарифов",
+    "rightDelta": {
+      "reputation": -12,
+      "budget": 15,
+      "team": 2,
+      "security": 0,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c27",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Наш информатор в конкурентной фирме предлагает свежий план запуска. Купим данные или проверим ловушку?",
+    "leftText": "Купить данные у источника",
+    "leftDelta": {
+      "reputation": -6,
+      "budget": -12,
+      "team": 0,
+      "security": -10,
+      "boardofdirectors": 8
+    },
+    "rightText": "Проверить на ловушку",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -5,
+      "team": 1,
+      "security": 12,
+      "boardofdirectors": 3
+    }
+  },
+  {
+    "id": "c28",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "В отделе разработки растёт текучка. Введём гибридный график без жёсткого трекинга или дадим опционы ключевым кадрам?",
+    "leftText": "Гибрид без трекинга",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": 0,
+      "team": 14,
+      "security": -5,
+      "boardofdirectors": -7
+    },
+    "rightText": "Опционы ключевым кадрам",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -11,
+      "team": 9,
+      "security": 2,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c29",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Контрагент грозит иском из-за задержки поставки. Закроем мировую выплатой или пойдём в долгий арбитраж?",
+    "leftText": "Закрыть мировую выплатой",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -14,
+      "team": 2,
+      "security": 4,
+      "boardofdirectors": -5
+    },
+    "rightText": "Пойти в долгий арбитраж",
+    "rightDelta": {
+      "reputation": -7,
+      "budget": -6,
+      "team": -4,
+      "security": -3,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c30",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "Порт задержал контейнер с комплектующими. Перебросим груз авиадоставкой или пересоберём партии из остатков?",
+    "leftText": "Отправить авиадоставкой",
+    "leftDelta": {
+      "reputation": 7,
+      "budget": -16,
+      "team": 3,
+      "security": 2,
+      "boardofdirectors": -4
+    },
+    "rightText": "Собрать из остатков",
+    "rightDelta": {
+      "reputation": -6,
+      "budget": 5,
+      "team": -8,
+      "security": -2,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c31",
+    "author": "Фиксер Амадей",
+    "text": "Могу тихо замять скандал с подрядчиком через нужных людей в мэрии. Дорого, но о шуме в городе забудут за сутки.",
+    "leftText": "Замять через Амадея",
+    "leftDelta": {
+      "reputation": 8,
+      "budget": -17,
+      "team": -3,
+      "security": -9,
+      "boardofdirectors": 10
+    },
+    "rightText": "Решить официально",
+    "rightDelta": {
+      "reputation": -9,
+      "budget": -5,
+      "team": 2,
+      "security": 6,
+      "boardofdirectors": -6
+    }
+  },
+  {
+    "id": "c32",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы нашли уязвимость в твоём внешнем шлюзе. Закроешь её сам и дашь нам голос в обсуждении — не опубликуем эксплойт.",
+    "leftText": "Закрыть шлюз и пойти на контакт",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": -4,
+      "team": 4,
+      "security": 13,
+      "boardofdirectors": -11
+    },
+    "rightText": "Отвергнуть ультиматум",
+    "rightDelta": {
+      "reputation": -10,
+      "budget": 0,
+      "team": -3,
+      "security": -16,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c33",
+    "author": "Финансист Йен Франклин",
+    "text": "Валютные колебания бьют по закупкам. Захеджируем риски через форвард или оставим открытую позицию?",
+    "leftText": "Захеджировать форвардом",
+    "leftDelta": {
+      "reputation": 1,
+      "budget": -8,
+      "team": 0,
+      "security": 5,
+      "boardofdirectors": 6
+    },
+    "rightText": "Оставить открытую позицию",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": 14,
+      "team": -2,
+      "security": -4,
+      "boardofdirectors": -9
+    }
+  },
+  {
+    "id": "c34",
+    "author": "Коммандор Кабуто",
+    "text": "В серверной комнате сработал датчик вибрации. Проведём полную эвакуацию и проверку или ограничимся удалённым логом?",
+    "leftText": "Полная проверка объекта",
+    "leftDelta": {
+      "reputation": -2,
+      "budget": -7,
+      "team": -6,
+      "security": 15,
+      "boardofdirectors": 2
+    },
+    "rightText": "Только удалённый лог",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": 3,
+      "team": 2,
+      "security": -13,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c35",
+    "author": "Главный Инженер Николо",
+    "text": "Команда предлагает перевести внутренние инструменты на open-source движок. Сэкономим лицензии, но потеряем поддержку вендора.",
+    "leftText": "Перейти на open-source",
+    "leftDelta": {
+      "reputation": 6,
+      "budget": 10,
+      "team": 8,
+      "security": -9,
+      "boardofdirectors": -3
+    },
+    "rightText": "Сохранить вендорскую поддержку",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": -11,
+      "team": -4,
+      "security": 7,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c36",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "В соцсетях раскручивают мем о нашем корпоративном сленге. Подхватим иронию или выпустим строгую справку?",
+    "leftText": "Подхватить иронию",
+    "leftDelta": {
+      "reputation": 11,
+      "budget": -2,
+      "team": 7,
+      "security": 0,
+      "boardofdirectors": -8
+    },
+    "rightText": "Выпустить строгую справку",
+    "rightDelta": {
+      "reputation": -7,
+      "budget": 0,
+      "team": -5,
+      "security": 2,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c37",
+    "author": "Директор Ода Мацуёши",
+    "text": "Один из членов совета предлагает продать непрофильный актив. Быстро пополним казну или сохраним долю рынка?",
+    "leftText": "Продать непрофильный актив",
+    "leftDelta": {
+      "reputation": -4,
+      "budget": 17,
+      "team": -6,
+      "security": 0,
+      "boardofdirectors": 11
+    },
+    "rightText": "Сохранить актив",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": -6,
+      "team": 4,
+      "security": 2,
+      "boardofdirectors": -10
+    }
+  },
+  {
+    "id": "c38",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Зафиксирована утечка черновиков презентации из филиала. Проведём внутреннее расследование или подсунем дезинформацию?",
+    "leftText": "Внутреннее расследование",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": -5,
+      "team": -11,
+      "security": 11,
+      "boardofdirectors": 4
+    },
+    "rightText": "Подсунуть дезинформацию",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": -4,
+      "team": 1,
+      "security": 8,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c39",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Новички жалуются на долгий онбординг. Запустим программу наставничества или дадим им ускоренный курс без менторов?",
+    "leftText": "Программа наставничества",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -6,
+      "team": 12,
+      "security": 3,
+      "boardofdirectors": -3
+    },
+    "rightText": "Ускоренный курс без менторов",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 4,
+      "team": -9,
+      "security": -4,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c40",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Обновились требования к хранению журналов доступа. Внедрим жёсткое шифрование или оставим текущий стандарт до проверки?",
+    "leftText": "Внедрить жёсткое шифрование",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": -9,
+      "team": -3,
+      "security": 14,
+      "boardofdirectors": 2
+    },
+    "rightText": "Оставить текущий стандарт",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": 5,
+      "team": 2,
+      "security": -12,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c41",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "Поставщик снизил цену при условии заказа сразу на полгода. Заморозим бюджет сейчас или будем брать мелкими партиями?",
+    "leftText": "Заказать на полгода вперёд",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -15,
+      "team": 2,
+      "security": 4,
+      "boardofdirectors": 7
+    },
+    "rightText": "Брать мелкими партиями",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 7,
+      "team": -3,
+      "security": -5,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c42",
+    "author": "Фиксер Амадей",
+    "text": "У меня есть доступ к закрытому тендеру партнёра. Подскажу стартовую вилку цен за процент от сделки?",
+    "leftText": "Взять инсайд у Амадея",
+    "leftDelta": {
+      "reputation": -11,
+      "budget": 14,
+      "team": -2,
+      "security": -11,
+      "boardofdirectors": 8
+    },
+    "rightText": "Участвовать вслепую",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": -7,
+      "team": 2,
+      "security": 5,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c43",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы выложим схему ваших подрядчиков, если вы не откроете данные о выбросах на старом заводе.",
+    "leftText": "Раскрыть данные о заводе",
+    "leftDelta": {
+      "reputation": 9,
+      "budget": -10,
+      "team": 6,
+      "security": -6,
+      "boardofdirectors": -13
+    },
+    "rightText": "Скрыть данные и держать оборону",
+    "rightDelta": {
+      "reputation": -13,
+      "budget": 3,
+      "team": -6,
+      "security": -9,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c44",
+    "author": "Финансист Йен Франклин",
+    "text": "Налоговая служба запросила пояснения по амортизации. Подадим пакет сразу или привлечём внешнего аудитора?",
+    "leftText": "Подать пакет сразу",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": 3,
+      "team": -2,
+      "security": -4,
+      "boardofdirectors": -5
+    },
+    "rightText": "Привлечь внешнего аудитора",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": -11,
+      "team": 1,
+      "security": 6,
+      "boardofdirectors": 8
+    }
+  },
+  {
+    "id": "c45",
+    "author": "Коммандор Кабуто",
+    "text": "Во время учений система доступа дала сбой на 40 секунд. Проведём внеплановый аудит или спишем на калибровку?",
+    "leftText": "Внеплановый аудит доступа",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": -6,
+      "team": -7,
+      "security": 14,
+      "boardofdirectors": 3
+    },
+    "rightText": "Списать на калибровку",
+    "rightDelta": {
+      "reputation": 1,
+      "budget": 2,
+      "team": 3,
+      "security": -11,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c46",
+    "author": "Главный Инженер Николо",
+    "text": "Разработчики просят выделить неделю на рефакторинг технического долга. Согласуем паузу в фичах или оставим темп?",
+    "leftText": "Неделя на рефакторинг",
+    "leftDelta": {
+      "reputation": -2,
+      "budget": -4,
+      "team": 13,
+      "security": 7,
+      "boardofdirectors": -8
+    },
+    "rightText": "Сохранить темп фич",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": 6,
+      "team": -11,
+      "security": -6,
+      "boardofdirectors": 9
+    }
+  },
+  {
+    "id": "c47",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Блогеры критикуют интерфейс нового продукта. Запустим открытый опрос пользователей или ответим через техподдержку?",
+    "leftText": "Открытый опрос пользователей",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -3,
+      "team": 4,
+      "security": 0,
+      "boardofdirectors": -5
+    },
+    "rightText": "Ответ через техподдержку",
+    "rightDelta": {
+      "reputation": -6,
+      "budget": 2,
+      "team": -4,
+      "security": 2,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c48",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет настаивает на дивидендах уже в этом цикле. Выплатим дивиденды или оставим прибыль на развитие?",
+    "leftText": "Выплатить дивиденды",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -16,
+      "team": -5,
+      "security": 0,
+      "boardofdirectors": 15
+    },
+    "rightText": "Оставить на развитие",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": 11,
+      "team": 6,
+      "security": 2,
+      "boardofdirectors": -13
+    }
+  },
+  {
+    "id": "c49",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Замечен сканер портов со стороны соседнего кластера. Заблокируем подсеть жёстко или начнём пассивный сбор следов?",
+    "leftText": "Жёстко заблокировать подсеть",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": -3,
+      "team": -2,
+      "security": 13,
+      "boardofdirectors": 2
+    },
+    "rightText": "Пассивный сбор следов",
+    "rightDelta": {
+      "reputation": 1,
+      "budget": -4,
+      "team": 2,
+      "security": 7,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c50",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Два отдела спорят о зонах ответственности. Проведём общую сессию синхронизации или спустим приказ сверху?",
+    "leftText": "Сессия синхронизации",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -3,
+      "team": 11,
+      "security": 1,
+      "boardofdirectors": -4
+    },
+    "rightText": "Жёсткий приказ сверху",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": 2,
+      "team": -10,
+      "security": 3,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c51",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Новый партнёр просит изменить типовой договор. Пойдём на уступки ради сделки или оставим стандартные рамки?",
+    "leftText": "Пойти на уступки",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": 11,
+      "team": 1,
+      "security": -8,
+      "boardofdirectors": 5
+    },
+    "rightText": "Оставить стандартные рамки",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": -6,
+      "team": 0,
+      "security": 7,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c52",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "На складе скопился неликвид прошлой серии. Устроим распродажу со скидкой или отправим на утилизацию/переработку?",
+    "leftText": "Распродажа со скидкой",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": 12,
+      "team": -3,
+      "security": 0,
+      "boardofdirectors": 6
+    },
+    "rightText": "Переработка партии",
+    "rightDelta": {
+      "reputation": 8,
+      "budget": -9,
+      "team": 3,
+      "security": 3,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c53",
+    "author": "Фиксер Амадей",
+    "text": "Могу перехватить курьера с документами конкурента до передачи в суд. Риск высокий, но козырь будет у нас.",
+    "leftText": "Перехватить документы",
+    "leftDelta": {
+      "reputation": -12,
+      "budget": -13,
+      "team": -4,
+      "security": -14,
+      "boardofdirectors": 11
+    },
+    "rightText": "Не вмешиваться",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": 0,
+      "team": 3,
+      "security": 6,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c54",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы подготовили открытое письмо о вашей кадровой политике. Дай нам комментарий от первого лица или выложим без него.",
+    "leftText": "Дать прямой комментарий",
+    "leftDelta": {
+      "reputation": 7,
+      "budget": -2,
+      "team": 5,
+      "security": -5,
+      "boardofdirectors": -10
+    },
+    "rightText": "Проигнорировать письмо",
+    "rightDelta": {
+      "reputation": -12,
+      "budget": 0,
+      "team": -7,
+      "security": -4,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c55",
+    "author": "Финансист Йен Франклин",
+    "text": "Резервный счёт вырос сверх нормы. Отправим излишек на депозит под процент или закроем часть долга досрочно?",
+    "leftText": "Отправить на депозит",
+    "leftDelta": {
+      "reputation": 1,
+      "budget": 10,
+      "team": 0,
+      "security": 2,
+      "boardofdirectors": 5
+    },
+    "rightText": "Погасить долг досрочно",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": -12,
+      "team": 2,
+      "security": 4,
+      "boardofdirectors": 9
+    }
+  },
+  {
+    "id": "c56",
+    "author": "Коммандор Кабуто",
+    "text": "Часть камер на периметре даёт помехи в туман. Заменим оптику на тепловизоры или скорректируем смены постов?",
+    "leftText": "Поставить тепловизоры",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": -13,
+      "team": 2,
+      "security": 15,
+      "boardofdirectors": 3
+    },
+    "rightText": "Скорректировать смены",
+    "rightDelta": {
+      "reputation": 1,
+      "budget": -3,
+      "team": -6,
+      "security": 7,
+      "boardofdirectors": 1
+    }
+  },
+  {
+    "id": "c57",
+    "author": "Главный Инженер Николо",
+    "text": "Автотесты замедлили сборку на 25%. Ослабим порог покрытия ради скорости или оставим строгие проверки?",
+    "leftText": "Ослабить порог тестов",
+    "leftDelta": {
+      "reputation": -4,
+      "budget": 5,
+      "team": 6,
+      "security": -11,
+      "boardofdirectors": 6
+    },
+    "rightText": "Оставить строгие проверки",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": -6,
+      "team": -7,
+      "security": 11,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c58",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Запускаем новый корпоративный дайджест. Сделаем его еженедельным и живым или сухим ежемесячным отчётом?",
+    "leftText": "Еженедельный живой дайджест",
+    "leftDelta": {
+      "reputation": 9,
+      "budget": -6,
+      "team": 8,
+      "security": -3,
+      "boardofdirectors": -6
+    },
+    "rightText": "Сухой ежемесячный отчёт",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": -2,
+      "team": -3,
+      "security": 3,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c59",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет предлагает пересмотреть твой годовой бонус в привязке к чистой прибыли. Примем новые условия или оспорим?",
+    "leftText": "Принять новые KPI",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": 7,
+      "team": -4,
+      "security": 0,
+      "boardofdirectors": 14
+    },
+    "rightText": "Оспорить в совете",
+    "rightDelta": {
+      "reputation": 3,
+      "budget": 0,
+      "team": 4,
+      "security": 0,
+      "boardofdirectors": -14
+    }
+  },
+  {
+    "id": "c60",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Обнаружен фишинговый домен, похожий на наш. Заблокируем его через провайдеров или запустим ловушку для атакующих?",
+    "leftText": "Заблокировать домен",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -4,
+      "team": 1,
+      "security": 12,
+      "boardofdirectors": 3
+    },
+    "rightText": "Запустить ловушку",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": -7,
+      "team": -2,
+      "security": 10,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c61",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Назревает недовольство правилами командировок. Поднимем суточные или введём единый лимит на все поездки?",
+    "leftText": "Поднять суточные",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -10,
+      "team": 13,
+      "security": 0,
+      "boardofdirectors": -6
+    },
+    "rightText": "Единый жёсткий лимит",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 8,
+      "team": -11,
+      "security": 2,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c62",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Сотрудник уходит к прямому конкуренту с доступом к некритичным заметкам. Оформим строгий NDA или отпустим стандартно?",
+    "leftText": "Подписать строгий NDA",
+    "leftDelta": {
+      "reputation": -4,
+      "budget": -4,
+      "team": -5,
+      "security": 11,
+      "boardofdirectors": 4
+    },
+    "rightText": "Отпустить стандартно",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": 0,
+      "team": 5,
+      "security": -9,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c63",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "Центральный распределитель перегружен в пиковые часы. Откроем ночную смену погрузки или сдвинем окна выдачи?",
+    "leftText": "Открыть ночную смену",
+    "leftDelta": {
+      "reputation": 6,
+      "budget": -11,
+      "team": -9,
+      "security": -2,
+      "boardofdirectors": 5
+    },
+    "rightText": "Сдвинуть окна выдачи",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": 4,
+      "team": 3,
+      "security": 2,
+      "boardofdirectors": -2
+    }
+  },
+  {
+    "id": "c64",
+    "author": "Фиксер Амадей",
+    "text": "Могу убрать неудобный пункт из отчёта партнёра до публикации. Ценник кусается, но репутационный удар не дойдёт.",
+    "leftText": "Воспользоваться услугой",
+    "leftDelta": {
+      "reputation": 9,
+      "budget": -15,
+      "team": -2,
+      "security": -8,
+      "boardofdirectors": 9
+    },
+    "rightText": "Отказаться",
+    "rightDelta": {
+      "reputation": -8,
+      "budget": 0,
+      "team": 2,
+      "security": 5,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c65",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы следим за вашими закупками серверного железа. Опубликуем список переплат, если не наведёте порядок в тендерах.",
+    "leftText": "Провести открытый аудит закупок",
+    "leftDelta": {
+      "reputation": 8,
+      "budget": -8,
+      "team": 4,
+      "security": 5,
+      "boardofdirectors": -11
+    },
+    "rightText": "Закрыть тендеры от посторонних",
+    "rightDelta": {
+      "reputation": -11,
+      "budget": 5,
+      "team": -5,
+      "security": -8,
+      "boardofdirectors": 8
+    }
+  },
+  {
+    "id": "c66",
+    "author": "Финансист Йен Франклин",
+    "text": "Клиент просит отсрочку платежа на 60 дней за расширение контракта. Дадим отсрочку или потребуем предоплату?",
+    "leftText": "Дать отсрочку на 60 дней",
+    "leftDelta": {
+      "reputation": 6,
+      "budget": -11,
+      "team": 2,
+      "security": 0,
+      "boardofdirectors": 7
+    },
+    "rightText": "Потребовать предоплату",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": 12,
+      "team": -2,
+      "security": 2,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c67",
+    "author": "Коммандор Кабуто",
+    "text": "На складе замечен посторонний бейдж в базе доступа. Заблокируем все карты для перевыпуска или точечно отзовём ключ?",
+    "leftText": "Точечно отозвать ключ",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -2,
+      "team": 2,
+      "security": 8,
+      "boardofdirectors": 1
+    },
+    "rightText": "Перевыпустить все пропуска",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": -10,
+      "team": -8,
+      "security": 16,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c68",
+    "author": "Главный Инженер Николо",
+    "text": "Предлагают перейти на микросервисную шину событий. Получим гибкость, но усложним отладку в продакшене.",
+    "leftText": "Внедрить шину событий",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -9,
+      "team": -8,
+      "security": -6,
+      "boardofdirectors": 7
+    },
+    "rightText": "Оставить монолитное ядро",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": 5,
+      "team": 6,
+      "security": 6,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c69",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Журналисты спрашивают о смене приоритетов в компании. Подготовим прозрачный FAQ или ограничимся коротким заявлением?",
+    "leftText": "Подготовить прозрачный FAQ",
+    "leftDelta": {
+      "reputation": 10,
+      "budget": -3,
+      "team": 6,
+      "security": -4,
+      "boardofdirectors": -7
+    },
+    "rightText": "Короткое официальное заявление",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": 0,
+      "team": -3,
+      "security": 3,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c70",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет предлагает создать специальный комитет контроля расходов. Поддержим инициативу или сохраним операционную свободу?",
+    "leftText": "Поддержать комитет контроля",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": 8,
+      "team": -5,
+      "security": 4,
+      "boardofdirectors": 13
+    },
+    "rightText": "Сохранить свободу действий",
+    "rightDelta": {
+      "reputation": 3,
+      "budget": -5,
+      "team": 5,
+      "security": -2,
+      "boardofdirectors": -12
+    }
+  },
+  {
+    "id": "c71",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Выявлен нестандартный исходящий трафик с рабочей станции. Изолируем машину сразу или проследим куда идут пакеты?",
+    "leftText": "Немедленно изолировать узел",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": -3,
+      "team": -4,
+      "security": 14,
+      "boardofdirectors": 3
+    },
+    "rightText": "Проследить маршрут пакетов",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -4,
+      "team": 0,
+      "security": 9,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c72",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Команда просит бюджет на внутренние хакатоны и воркшопы. Выделим средства или сфокусируемся на текущих задачах?",
+    "leftText": "Провести хакатоны и воркшопы",
+    "leftDelta": {
+      "reputation": 6,
+      "budget": -8,
+      "team": 14,
+      "security": 0,
+      "boardofdirectors": -5
+    },
+    "rightText": "Только текущие задачи",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 5,
+      "team": -9,
+      "security": 2,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c73",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Партнёр предлагает совместное предприятие с разделением рисков. Подпишем с жёстким выходом или откажемся?",
+    "leftText": "Подписать с жёстким выходом",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": 10,
+      "team": 2,
+      "security": 5,
+      "boardofdirectors": 8
+    },
+    "rightText": "Отказаться от СП",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": -4,
+      "team": 0,
+      "security": 4,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c74",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "На трассе задержка из-за ремонта моста. Пустим колонну в объезд по просёлкам или подождём открытия полосы?",
+    "leftText": "Объезд по запасным трассам",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -9,
+      "team": -4,
+      "security": -7,
+      "boardofdirectors": 2
+    },
+    "rightText": "Подождать открытия полосы",
+    "rightDelta": {
+      "reputation": -7,
+      "budget": 4,
+      "team": 2,
+      "security": 3,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c75",
+    "author": "Фиксер Амадей",
+    "text": "Могу устроить тихую встречу с нужным чиновником до заседания комиссии. Решит вопрос быстро, но оставит след в связях.",
+    "leftText": "Организовать встречу",
+    "leftDelta": {
+      "reputation": -7,
+      "budget": -13,
+      "team": 0,
+      "security": -8,
+      "boardofdirectors": 11
+    },
+    "rightText": "Идти официальным путём",
+    "rightDelta": {
+      "reputation": 6,
+      "budget": -5,
+      "team": 2,
+      "security": 5,
+      "boardofdirectors": -6
+    }
+  },
+  {
+    "id": "c76",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы знаем о скрытой комиссии в вашем контракте с подрядчиком. Расторгните его сами или увидите разбор в сети.",
+    "leftText": "Пересмотреть контракт публично",
+    "leftDelta": {
+      "reputation": 8,
+      "budget": -9,
+      "team": 5,
+      "security": 4,
+      "boardofdirectors": -12
+    },
+    "rightText": "Удержать старый контракт",
+    "rightDelta": {
+      "reputation": -14,
+      "budget": 8,
+      "team": -6,
+      "security": -7,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c77",
+    "author": "Финансист Йен Франклин",
+    "text": "Ставка по кредитной линии снизилась на два пункта. Рефинансируем долг сейчас или оставим текущую структуру?",
+    "leftText": "Рефинансировать сейчас",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": 13,
+      "team": 0,
+      "security": 0,
+      "boardofdirectors": 8
+    },
+    "rightText": "Оставить как есть",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": -6,
+      "team": 1,
+      "security": 2,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c78",
+    "author": "Коммандор Кабуто",
+    "text": "Внешний подрядчик просит круглосуточный доступ к серверной на выходные. Выдадим временный пропуск или пустим только в будни?",
+    "leftText": "Пускать только в будни",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": -2,
+      "team": 1,
+      "security": 13,
+      "boardofdirectors": 2
+    },
+    "rightText": "Выдать пропуск на выходные",
+    "rightDelta": {
+      "reputation": 3,
+      "budget": 5,
+      "team": -3,
+      "security": -14,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c79",
+    "author": "Главный Инженер Николо",
+    "text": "Обновление базы данных требует короткого окна простоя. Проведём ночью с резервным снимком или отложим на следующий спринт?",
+    "leftText": "Обновить ночью со снимком",
+    "leftDelta": {
+      "reputation": -2,
+      "budget": -5,
+      "team": -6,
+      "security": 10,
+      "boardofdirectors": 4
+    },
+    "rightText": "Отложить на спринт",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": 3,
+      "team": 4,
+      "security": -8,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c80",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "У нас есть история успеха скромного сотрудника. Сделаем из неё главный материал номера или оставим в боковой колонке?",
+    "leftText": "Сделать главным материалом",
+    "leftDelta": {
+      "reputation": 9,
+      "budget": -2,
+      "team": 11,
+      "security": 0,
+      "boardofdirectors": -6
+    },
+    "rightText": "Оставить в боковой колонке",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": 1,
+      "team": -4,
+      "security": 2,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c81",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет спрашивает, готовы ли мы к агрессивному поглощению мелкого конкурента. Начнём переговоры или будем расти органически?",
+    "leftText": "Начать переговоры о сделке",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": -16,
+      "team": -7,
+      "security": -4,
+      "boardofdirectors": 15
+    },
+    "rightText": "Расти органически",
+    "rightDelta": {
+      "reputation": 6,
+      "budget": 8,
+      "team": 6,
+      "security": 4,
+      "boardofdirectors": -11
+    }
+  },
+  {
+    "id": "c82",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "В открытой сети всплыли фрагменты старых паролей партнёров. Предупредим их напрямую или проверим свои ключи?",
+    "leftText": "Проверить ключи и предупредить",
+    "leftDelta": {
+      "reputation": 6,
+      "budget": -5,
+      "team": 1,
+      "security": 13,
+      "boardofdirectors": 3
+    },
+    "rightText": "Проверить только свои ключи",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": -2,
+      "team": 0,
+      "security": 8,
+      "boardofdirectors": 2
+    }
+  },
+  {
+    "id": "c83",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Сотрудники просят пересмотреть систему грейдов. Введём прозрачную матрицу роста или оставим индивидуальные надбавки?",
+    "leftText": "Ввести матрицу грейдов",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -7,
+      "team": 13,
+      "security": 0,
+      "boardofdirectors": 4
+    },
+    "rightText": "Оставить надбавки",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 4,
+      "team": -9,
+      "security": 0,
+      "boardofdirectors": 3
+    }
+  },
+  {
+    "id": "c84",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Появилась лазейка в новом регламенте отчётности. Используем её для экономии или закроем до начала проверки?",
+    "leftText": "Закрыть лазейку заранее",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -6,
+      "team": 1,
+      "security": 10,
+      "boardofdirectors": -4
+    },
+    "rightText": "Использовать для экономии",
+    "rightDelta": {
+      "reputation": -8,
+      "budget": 10,
+      "team": -2,
+      "security": -10,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c85",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "Холодильный контур на складе требует профилактики. Остановим секцию на день или проведём работы на ходу?",
+    "leftText": "Остановить секцию на день",
+    "leftDelta": {
+      "reputation": -4,
+      "budget": -6,
+      "team": -4,
+      "security": 11,
+      "boardofdirectors": 2
+    },
+    "rightText": "Провести работы на ходу",
+    "rightDelta": {
+      "reputation": 3,
+      "budget": 3,
+      "team": -5,
+      "security": -11,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c86",
+    "author": "Фиксер Амадей",
+    "text": "Могу ускорить согласование лицензии в обход очереди. Дорого, но запуск сдвинется на месяц раньше.",
+    "leftText": "Ускорить через Амадея",
+    "leftDelta": {
+      "reputation": -9,
+      "budget": -15,
+      "team": 2,
+      "security": -9,
+      "boardofdirectors": 10
+    },
+    "rightText": "Ждать в общей очереди",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": 0,
+      "team": -3,
+      "security": 5,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c87",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы проверили ваш публичный API и нашли лишние поля в ответах. Почистишь без шума — не поднимем тему.",
+    "leftText": "Почистить API и поблагодарить",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": -3,
+      "team": 3,
+      "security": 14,
+      "boardofdirectors": -8
+    },
+    "rightText": "Сделать вид, что так и надо",
+    "rightDelta": {
+      "reputation": -11,
+      "budget": 0,
+      "team": -4,
+      "security": -12,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c88",
+    "author": "Финансист Йен Франклин",
+    "text": "Крупный заказчик просит скидку за объём на весь год. Снизим маржу ради оборота или удержим прайс?",
+    "leftText": "Дать скидку за объём",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": 8,
+      "team": 3,
+      "security": 0,
+      "boardofdirectors": -7
+    },
+    "rightText": "Удержать прайс",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": -7,
+      "team": -2,
+      "security": 2,
+      "boardofdirectors": 9
+    }
+  },
+  {
+    "id": "c89",
+    "author": "Коммандор Кабуто",
+    "text": "На периметре участились ложные срабатывания датчиков. Перенастроим чувствительность или добавим визуальный контроль?",
+    "leftText": "Добавить визуальный контроль",
+    "leftDelta": {
+      "reputation": 1,
+      "budget": -8,
+      "team": -3,
+      "security": 13,
+      "boardofdirectors": 3
+    },
+    "rightText": "Ослабить чувствительность",
+    "rightDelta": {
+      "reputation": 1,
+      "budget": 2,
+      "team": 3,
+      "security": -12,
+      "boardofdirectors": -2
+    }
+  },
+  {
+    "id": "c90",
+    "author": "Главный Инженер Николо",
+    "text": "Новый фреймворк обещает меньше багов, но миграция займёт два спринта. Мигрируем сейчас или оставим текущий стек?",
+    "leftText": "Мигрировать сейчас",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -10,
+      "team": -12,
+      "security": 8,
+      "boardofdirectors": 5
+    },
+    "rightText": "Оставить текущий стек",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": 5,
+      "team": 7,
+      "security": -4,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c91",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Вышел спорный обзор нашего продукта. Дадим развёрнутый ответ с цифрами или оставим без комментариев?",
+    "leftText": "Ответ с цифрами и фактами",
+    "leftDelta": {
+      "reputation": 11,
+      "budget": -2,
+      "team": 4,
+      "security": -3,
+      "boardofdirectors": -5
+    },
+    "rightText": "Оставить без комментариев",
+    "rightDelta": {
+      "reputation": -8,
+      "budget": 0,
+      "team": -3,
+      "security": 2,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c92",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет предлагает ужесточить квартальный план прибыли. Примем жёсткую планку или договоримся о поэтапном росте?",
+    "leftText": "Принять жёсткую планку",
+    "leftDelta": {
+      "reputation": -5,
+      "budget": 12,
+      "team": -10,
+      "security": 0,
+      "boardofdirectors": 14
+    },
+    "rightText": "Поэтапный рост",
+    "rightDelta": {
+      "reputation": 4,
+      "budget": 4,
+      "team": 6,
+      "security": 2,
+      "boardofdirectors": -11
+    }
+  },
+  {
+    "id": "c93",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Выявлен слабый пароль на тестовом стенде. Закроем стенд полностью или переведём на одноразовые ключи?",
+    "leftText": "Одноразовые ключи доступа",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -4,
+      "team": 2,
+      "security": 13,
+      "boardofdirectors": 3
+    },
+    "rightText": "Полностью закрыть стенд",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": 1,
+      "team": -8,
+      "security": 11,
+      "boardofdirectors": 1
+    }
+  },
+  {
+    "id": "c94",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Команда просит дополнительный выходной после крупного релиза. Согласуем отгул или компенсируем премией?",
+    "leftText": "Согласовать день отгула",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": 0,
+      "team": 14,
+      "security": 0,
+      "boardofdirectors": -7
+    },
+    "rightText": "Компенсировать премией",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -11,
+      "team": 6,
+      "security": 0,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c95",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Нужно обновить пользовательское соглашение под новые правила. Сделаем понятный текст или оставим формальный?",
+    "leftText": "Понятный прозрачный текст",
+    "leftDelta": {
+      "reputation": 9,
+      "budget": -4,
+      "team": 2,
+      "security": 5,
+      "boardofdirectors": -6
+    },
+    "rightText": "Формальный юридический текст",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": -2,
+      "team": -2,
+      "security": 6,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c96",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "Новый перевозчик предлагает тариф ниже рынка, но без страховки груза. Рискнём или возьмём застрахованный рейс?",
+    "leftText": "Застрахованный рейс",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -10,
+      "team": 2,
+      "security": 8,
+      "boardofdirectors": 3
+    },
+    "rightText": "Дешёвый рейс без страховки",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": 9,
+      "team": -2,
+      "security": -11,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c97",
+    "author": "Фиксер Амадей",
+    "text": "Могу тихо вывести из игры нежелательного конкурента в тендере. Дорого, но контракт почти в кармане.",
+    "leftText": "Сделать через Амадея",
+    "leftDelta": {
+      "reputation": -13,
+      "budget": -16,
+      "team": -3,
+      "security": -10,
+      "boardofdirectors": 12
+    },
+    "rightText": "Бороться открыто",
+    "rightDelta": {
+      "reputation": 6,
+      "budget": -6,
+      "team": 3,
+      "security": 5,
+      "boardofdirectors": -6
+    }
+  },
+  {
+    "id": "c98",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы заметили, что у вас устарели сертификаты на одном из узлов. Обновишь вовремя — не сделаем разбор в сети.",
+    "leftText": "Срочно обновить сертификаты",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -3,
+      "team": 2,
+      "security": 13,
+      "boardofdirectors": -5
+    },
+    "rightText": "Тянуть до планового окна",
+    "rightDelta": {
+      "reputation": -9,
+      "budget": 2,
+      "team": -3,
+      "security": -13,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c99",
+    "author": "Финансист Йен Франклин",
+    "text": "Появилась возможность досрочно закрыть дорогой займ за счёт свободных средств. Закроем или оставим подушку?",
+    "leftText": "Закрыть займ досрочно",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": -14,
+      "team": 1,
+      "security": 3,
+      "boardofdirectors": 9
+    },
+    "rightText": "Сохранить подушку кэша",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": 9,
+      "team": 2,
+      "security": 4,
+      "boardofdirectors": -6
+    }
+  },
+  {
+    "id": "c100",
+    "author": "Коммандор Кабуто",
+    "text": "На территории обнаружен бесхозный кейс. Вызовем сапёрную/спецгруппу и остановим сектор или проверим сами?",
+    "leftText": "Остановить сектор и вызвать спецгруппу",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": -7,
+      "team": -6,
+      "security": 16,
+      "boardofdirectors": 3
+    },
+    "rightText": "Проверить силами смены",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": 0,
+      "team": -4,
+      "security": -12,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c101",
+    "author": "Главный Инженер Николо",
+    "text": "Сервис логирования съедает лишний трафик и память. Урежем детализацию логов или добавим ноды хранения?",
+    "leftText": "Урезать детализацию логов",
+    "leftDelta": {
+      "reputation": 0,
+      "budget": 7,
+      "team": 4,
+      "security": -10,
+      "boardofdirectors": 5
+    },
+    "rightText": "Добавить ноды хранения",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -10,
+      "team": -3,
+      "security": 9,
+      "boardofdirectors": -2
+    }
+  },
+  {
+    "id": "c102",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Читатели просят закулисье о том, как принимаются решения в компании. Сделаем серию колонок или оставим в тайне?",
+    "leftText": "Серия колонок о кухне",
+    "leftDelta": {
+      "reputation": 11,
+      "budget": -3,
+      "team": 7,
+      "security": -5,
+      "boardofdirectors": -9
+    },
+    "rightText": "Оставить за закрытыми дверями",
+    "rightDelta": {
+      "reputation": -6,
+      "budget": 0,
+      "team": -4,
+      "security": 4,
+      "boardofdirectors": 7
+    }
+  },
+  {
+    "id": "c103",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет предлагает привязать оплату топ-менеджмента к росту капитализации. Поддержим или оставим фиксированную часть?",
+    "leftText": "Привязать к капитализации",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": 9,
+      "team": -6,
+      "security": 0,
+      "boardofdirectors": 14
+    },
+    "rightText": "Оставить фиксированную часть",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -5,
+      "team": 5,
+      "security": 0,
+      "boardofdirectors": -11
+    }
+  },
+  {
+    "id": "c104",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Замечены попытки подбора ключей к старому архиву. Сменим ключи и проверим журналы или отключим архив от сети?",
+    "leftText": "Отключить архив от сети",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": -2,
+      "team": -5,
+      "security": 14,
+      "boardofdirectors": 2
+    },
+    "rightText": "Сменить ключи и проверить логи",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -5,
+      "team": 0,
+      "security": 10,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c105",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "Сотрудники просят компенсировать расходы на домашний интернет и эргономику. Введём выплату или откажемся?",
+    "leftText": "Ввести выплату на рабочее место",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -9,
+      "team": 13,
+      "security": 2,
+      "boardofdirectors": -5
+    },
+    "rightText": "Отказать в выплате",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": 6,
+      "team": -10,
+      "security": 0,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c106",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Контрагент предлагает спорный пункт об ответственности за простои. Уберём его на переговорах или подпишем как есть?",
+    "leftText": "Настоять на правке пункта",
+    "leftDelta": {
+      "reputation": 2,
+      "budget": -5,
+      "team": 1,
+      "security": 7,
+      "boardofdirectors": -4
+    },
+    "rightText": "Подписать как есть",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 8,
+      "team": -2,
+      "security": -8,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c107",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "На складе заканчиваются упаковочные материалы. Закупим у нового поставщика быстрее или подождём основного?",
+    "leftText": "Взять у нового поставщика",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -8,
+      "team": 2,
+      "security": -5,
+      "boardofdirectors": 3
+    },
+    "rightText": "Подождать основного",
+    "rightDelta": {
+      "reputation": -7,
+      "budget": 3,
+      "team": -6,
+      "security": 2,
+      "boardofdirectors": -3
+    }
+  },
+  {
+    "id": "c108",
+    "author": "Фиксер Амадей",
+    "text": "Могу перенаправить внимание проверяющих на другой объект до конца недели. Дорого, но даёт передышку.",
+    "leftText": "Переключить внимание",
+    "leftDelta": {
+      "reputation": -8,
+      "budget": -14,
+      "team": 0,
+      "security": -7,
+      "boardofdirectors": 9
+    },
+    "rightText": "Принять проверку открыто",
+    "rightDelta": {
+      "reputation": 6,
+      "budget": -4,
+      "team": -3,
+      "security": 6,
+      "boardofdirectors": -6
+    }
+  },
+  {
+    "id": "c109",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы заметили, что ваши старые бэкапы лежат без шифрования. Зашифруешь в ближайшие часы — не поднимем шум.",
+    "leftText": "Зашифровать бэкапы",
+    "leftDelta": {
+      "reputation": 3,
+      "budget": -5,
+      "team": 2,
+      "security": 15,
+      "boardofdirectors": -6
+    },
+    "rightText": "Оставить как есть",
+    "rightDelta": {
+      "reputation": -12,
+      "budget": 0,
+      "team": -4,
+      "security": -15,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c110",
+    "author": "Финансист Йен Франклин",
+    "text": "Часть клиентов платит в рассрочку без процентов. Введём комиссию за рассрочку или оставим бесплатной для удержания?",
+    "leftText": "Оставить бесплатной",
+    "leftDelta": {
+      "reputation": 6,
+      "budget": -8,
+      "team": 2,
+      "security": 0,
+      "boardofdirectors": -6
+    },
+    "rightText": "Ввести комиссию",
+    "rightDelta": {
+      "reputation": -6,
+      "budget": 11,
+      "team": -2,
+      "security": 0,
+      "boardofdirectors": 8
+    }
+  },
+  {
+    "id": "c111",
+    "author": "Коммандор Кабуто",
+    "text": "На парковке у корпуса замечен чужой автомобиль в нерабочее время. Проверим номера и усилим обход или ограничимся записью?",
+    "leftText": "Усилить обход и проверку",
+    "leftDelta": {
+      "reputation": 1,
+      "budget": -6,
+      "team": -3,
+      "security": 12,
+      "boardofdirectors": 2
+    },
+    "rightText": "Ограничиться записью камер",
+    "rightDelta": {
+      "reputation": 0,
+      "budget": 2,
+      "team": 2,
+      "security": -10,
+      "boardofdirectors": -2
+    }
+  },
+  {
+    "id": "c112",
+    "author": "Главный Инженер Николо",
+    "text": "В релиз попала минорная ошибка в отчётах. Выпустим горячий патч сегодня или включим в следующий плановый?",
+    "leftText": "Выкатить горячий патч",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -4,
+      "team": -7,
+      "security": 6,
+      "boardofdirectors": 3
+    },
+    "rightText": "Включить в плановый релиз",
+    "rightDelta": {
+      "reputation": -5,
+      "budget": 3,
+      "team": 4,
+      "security": -5,
+      "boardofdirectors": -4
+    }
+  },
+  {
+    "id": "c113",
+    "author": "Главный Редактор Юпи Накамура",
+    "text": "Нам предлагают совместный спецпроект с нишевым медиа. Согласимся на эксперимент или сфокусируемся на основном канале?",
+    "leftText": "Запустить спецпроект",
+    "leftDelta": {
+      "reputation": 9,
+      "budget": -7,
+      "team": 5,
+      "security": -2,
+      "boardofdirectors": -5
+    },
+    "rightText": "Только основной канал",
+    "rightDelta": {
+      "reputation": -3,
+      "budget": 3,
+      "team": -2,
+      "security": 2,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c114",
+    "author": "Директор Ода Мацуёши",
+    "text": "Совет просит отчёт о том, как мы снизим зависимость от одного ключевого клиента. Покажем план диверсификации или будем защищать контракт?",
+    "leftText": "План диверсификации",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": -7,
+      "team": 3,
+      "security": 4,
+      "boardofdirectors": 11
+    },
+    "rightText": "Защищать ключевой контракт",
+    "rightDelta": {
+      "reputation": -2,
+      "budget": 9,
+      "team": -3,
+      "security": -2,
+      "boardofdirectors": -9
+    }
+  },
+  {
+    "id": "c115",
+    "author": "Глава Службы Разведки Линь Сяо Уэй",
+    "text": "Сотрудник открыл подозрительное вложение на рабочей почте. Проведём инструктаж для всех или заблокируем вложения?",
+    "leftText": "Заблокировать внешние вложения",
+    "leftDelta": {
+      "reputation": -3,
+      "budget": -2,
+      "team": -9,
+      "security": 14,
+      "boardofdirectors": 3
+    },
+    "rightText": "Провести инструктаж и фильтр",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -4,
+      "team": 3,
+      "security": 9,
+      "boardofdirectors": 2
+    }
+  },
+  {
+    "id": "c116",
+    "author": "Руководитель HR Джозефина Хорхе",
+    "text": "В командах не хватает старших специалистов на наставничество. Откроем внешний найм или вырастим сильных мидлов внутри?",
+    "leftText": "Вырастить сильных мидлов",
+    "leftDelta": {
+      "reputation": 4,
+      "budget": 3,
+      "team": 11,
+      "security": 2,
+      "boardofdirectors": -4
+    },
+    "rightText": "Открыть внешний найм",
+    "rightDelta": {
+      "reputation": 2,
+      "budget": -13,
+      "team": -5,
+      "security": -2,
+      "boardofdirectors": 6
+    }
+  },
+  {
+    "id": "c117",
+    "author": "Главный Юрист Марсий Вайнштейн",
+    "text": "Обновились нормы маркировки данных. Обновим шаблоны во всех системах или сначала проверим только новые?",
+    "leftText": "Обновить во всех системах",
+    "leftDelta": {
+      "reputation": 5,
+      "budget": -9,
+      "team": -5,
+      "security": 11,
+      "boardofdirectors": 5
+    },
+    "rightText": "Только новые системы",
+    "rightDelta": {
+      "reputation": -4,
+      "budget": 4,
+      "team": 2,
+      "security": -9,
+      "boardofdirectors": -5
+    }
+  },
+  {
+    "id": "c118",
+    "author": "Директор по Логистике Тимур Хан",
+    "text": "На складе вырос брак при комплектации. Введём двойную сверку заказов или ускорим конвейер?",
+    "leftText": "Ввести двойную сверку",
+    "leftDelta": {
+      "reputation": 7,
+      "budget": -6,
+      "team": -7,
+      "security": 6,
+      "boardofdirectors": 3
+    },
+    "rightText": "Ускорить конвейер",
+    "rightDelta": {
+      "reputation": -8,
+      "budget": 6,
+      "team": -6,
+      "security": -5,
+      "boardofdirectors": 4
+    }
+  },
+  {
+    "id": "c119",
+    "author": "Фиксер Амадей",
+    "text": "Могу договориться о тихом переносе неприятного слушания. Недёшево, но сэкономит нервы и время.",
+    "leftText": "Договориться через Амадея",
+    "leftDelta": {
+      "reputation": -6,
+      "budget": -14,
+      "team": 1,
+      "security": -8,
+      "boardofdirectors": 9
+    },
+    "rightText": "Идти на слушание как есть",
+    "rightDelta": {
+      "reputation": 5,
+      "budget": -4,
+      "team": -2,
+      "security": 4,
+      "boardofdirectors": -6
+    }
+  },
+  {
+    "id": "c120",
+    "author": "Хейди из группы \"АнтиКорп\"",
+    "text": "Мы видим, что вы собираете лишнюю телеметрию в бета-версии. Отключишь лишний сбор — оставим в покое.",
+    "leftText": "Отключить лишнюю телеметрию",
+    "leftDelta": {
+      "reputation": 8,
+      "budget": -2,
+      "team": 4,
+      "security": 11,
+      "boardofdirectors": -8
+    },
+    "rightText": "Оставить как есть",
+    "rightDelta": {
+      "reputation": -12,
+      "budget": 4,
+      "team": -5,
+      "security": -9,
+      "boardofdirectors": 5
+    }
+  },
+  {
+    "id": "c121",
+    "author": "Финансист Йен Франклин",
+    "text": "На счетах накопился остаток от закрытого проекта. Направим его на резерв или вложим в маркетинг запуска?",
+    "leftText": "Направить в резерв",
+    "leftDelta": {
+      "reputation": 1,
+      "budget": 11,
+      "team": 0,
+      "security": 4,
+      "boardofdirectors": 7
+    },
+    "rightText": "Вложить в маркетинг запуска",
+    "rightDelta": {
+      "reputation": 8,
+      "budget": -12,
+      "team": 3,
+      "security": 0,
+      "boardofdirectors": -5
+    }
+  }
+]

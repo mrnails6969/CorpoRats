@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0A10"
+    android:padding="16dp">
+
+    <!-- Кнопка меню справа -->
+    <ImageButton
+        android:id="@+id/btnMenu"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Главное меню"
+        android:src="@drawable/ic_menu"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/neon_pink" />
+
+    <!-- 5 шкал-иконок в одной строке левее кнопки меню -->
+    <LinearLayout
+        android:id="@+id/statsRow"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="8dp"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:weightSum="5"
+        app:layout_constraintBottom_toBottomOf="@id/btnMenu"
+        app:layout_constraintEnd_toStartOf="@id/btnMenu"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnMenu">
+
+        <com.example.projectgamecorporats.StatIconGaugeView
+            android:id="@+id/gaugeReputation"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:statIcon="@drawable/ic_stat_rep"
+            app:statProgress="50" />
+
+        <com.example.projectgamecorporats.StatIconGaugeView
+            android:id="@+id/gaugeBudget"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:statIcon="@drawable/ic_stat_balance"
+            app:statProgress="50" />
+
+        <com.example.projectgamecorporats.StatIconGaugeView
+            android:id="@+id/gaugeTeam"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:statIcon="@android:drawable/ic_menu_myplaces"
+            app:statProgress="50" />
+
+        <com.example.projectgamecorporats.StatIconGaugeView
+            android:id="@+id/gaugeSecurity"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:statIcon="@android:drawable/ic_lock_lock"
+            app:statProgress="50" />
+
+        <com.example.projectgamecorporats.StatIconGaugeView
+            android:id="@+id/gaugeBoard"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            app:statIcon="@drawable/ic_stat_board"
+            app:statProgress="50" />
+    </LinearLayout>
+
+    <!-- Счётчик ходов -->
+    <TextView
+        android:id="@+id/tvTurn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Цикл: 0"
+        android:textColor="@color/neon_cyan"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statsRow" />
+
+    <!-- Текст выбора над карточкой (выше elevation, чтобы не перекрывался при свайпе) -->
+    <TextView
+        android:id="@+id/tvChoiceHint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:alpha="0"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:maxLines="2"
+        android:minHeight="30dp"
+        android:paddingHorizontal="8dp"
+        android:text=""
+        android:textColor="@color/neon_cyan"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTurn" />
+
+    <!-- Карточка события: портрет во всю карту через PortraitImageView, текст реплики внизу -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardEvent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        app:cardBackgroundColor="#121212"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.69"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvChoiceHint">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <com.example.projectgamecorporats.PortraitImageView
+                android:id="@+id/ivPortrait"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="Портрет персонажа"
+                android:src="@drawable/portrait_kabuto"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/bottomScrimView"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@drawable/bg_card_text_scrim"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHeight_percent="0.35"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvCardText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="14dp"
+                android:text="Текст ситуации"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Имя персонажа под карточкой -->
+    <TextView
+        android:id="@+id/tvAuthor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Автор"
+        android:textColor="@color/neon_cyan"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardEvent" />
+
+    <!-- Список перков в коробочках в нижней части экрана -->
+    <HorizontalScrollView
+        android:id="@+id/perksScrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAuthor">
+
+        <LinearLayout
+            android:id="@+id/perksContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <!-- Сцена конца раунда -->
+    <FrameLayout
+        android:id="@+id/gameOverFlowLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Картинка провала на экран и текст концовки поверх нижнего затемнения -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/gameOverArtLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#0D0D0D"
+            android:visibility="visible">
+
+            <com.example.projectgamecorporats.PortraitImageView
+                android:id="@+id/ivGameOverArt"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="Иллюстрация концовки"
+                android:src="@android:drawable/ic_dialog_alert"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/gameOverScrim"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:background="@drawable/bg_gameover_text_scrim"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHeight_percent="0.45"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvGameOverTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:gravity="center"
+                android:paddingHorizontal="20dp"
+                android:text="Отставка CEO"
+                android:textColor="#FF4EC9"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/tvGameOverReason"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvGameOverReason"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:gravity="center"
+                android:paddingHorizontal="20dp"
+                android:textColor="@color/neon_cyan"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toTopOf="@id/tvGameOverContinueHint"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvGameOverContinueHint"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:alpha="0.85"
+                android:gravity="center"
+                android:text="◀ Свайпните или нажмите для статистики директора ▶"
+                android:textColor="#FF4EC9"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Статистика директора (свайп запускает новую игру) -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/directorStatsLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#0B0A10"
+            android:padding="20dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvDirectorStatsTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_neon_perk_box"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="СТАТИСТИКА ДИРЕКТОРА"
+                android:textColor="#FF4EC9"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvDirectorName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textColor="@color/neon_cyan"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvDirectorStatsTitle" />
+
+            <TextView
+                android:id="@+id/tvFinalTurns"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:textColor="#FF4EC9"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvDirectorName" />
+
+            <TextView
+                android:id="@+id/tvDirectorStatsSummary"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_neon_perk_box"
+                android:gravity="center"
+                android:lineSpacingExtra="8dp"
+                android:padding="16dp"
+                android:textColor="@color/neon_cyan"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toTopOf="@id/tvSwipeToRestartHint"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvFinalTurns" />
+
+            <TextView
+                android:id="@+id/tvSwipeToRestartHint"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_neon_perk_box"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="◀ Свайпните влево или вправо для новой игры ▶"
+                android:textColor="#FF4EC9"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

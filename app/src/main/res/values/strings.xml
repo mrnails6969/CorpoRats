@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CorpoRats</string>
+    <string name="stat_rep_default">Репа: 50</string>
+    <string name="stat_budget_default">Деньги: 50</string>
+    <string name="stat_team_default">Состав: 50</string>
+    <string name="stat_sec_default">Охрана: 50</string>
+    <string name="stat_dir_default">Директоры: 50</string>
+    <string name="turn_default">Ход: 0</string>
+    <string name="card_author_placeholder">Автор</string>
+    <string name="card_text_placeholder">Текст ситуации</string>
+    <string name="choice_hint">← Влево | Вправо →</string>
+    <string name="game_over_title">Конец правления</string>
+    <string name="restart_button">Начать заново</string>
+</resources>

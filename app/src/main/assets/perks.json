@@ -1,0 +1,248 @@
+[
+  {
+    "id": "money_cushion",
+    "characterId": "yen_franklin",
+    "characterName": "Йен Франклин",
+    "characterRole": "Финансист",
+    "portraitName": "portrait_franklin",
+    "title": "Денежная Подушка",
+    "pitchText": "Дорогой директор, мои бывшие коллеги из Банка \"EuroKreydUnited\" предлагают нашей корпе сотрудничество: на срок в 30 циклов они обеспечат нас финансами для наших трат.",
+    "description": "На 30 ходов бюджет не тратится при негативных выборах.",
+    "acceptLabel": "Хорошо, делай звонки своим приятелям.",
+    "declineLabel": "Не думаю что связываться с банками хорошая идея.",
+    "expireText": "Контракт закончился, обе стороны удовлетворены.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "boardofdirectors": -10
+    },
+    "effectType": "PREVENT_LOSS",
+    "protectedStats": ["budget"],
+    "floorValues": {}
+  },
+  {
+    "id": "mobilization",
+    "characterId": "commander_kabuto",
+    "characterName": "Коммандор Кабуто",
+    "characterRole": "Коммандор",
+    "portraitName": "portrait_kabuto",
+    "title": "Мобилизация",
+    "pitchText": "Шеф, я могу объявить полную мобилизацию войск корпы, они всегда будут готовы выйти на защиту наших интересов.",
+    "description": "На 30 ходов безопасность не тратится при негативных выборах.",
+    "acceptLabel": "Да, Капитан, объявляйте мобилизацию.",
+    "declineLabel": "Нет нужды, Капитан, отдыхайте.",
+    "expireText": "Конец мобилизации, солдаты возвращаются к старому расписанию работы.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "budget": -5
+    },
+    "effectType": "PREVENT_LOSS",
+    "protectedStats": ["security"],
+    "floorValues": {}
+  },
+  {
+    "id": "true_vision",
+    "characterId": "nikolo",
+    "characterName": "Николо",
+    "characterRole": "Главный Инженер",
+    "portraitName": "portrait_nicolo",
+    "title": "Имплант \"True Vision\"",
+    "pitchText": "Босс, у нас ПРОРЫВ в сфере технологий! Новый глазной имплант БУКВАЛЬНО позволит вам видеть плюсы и минусы жизни!",
+    "description": "За 30 бюджета открывает телеметрию (точные значения изменений по шкалам).",
+    "acceptLabel": "Если вопрос в цене: считай мой ответ - да.",
+    "declineLabel": "Сомнительно, пожалуй откажусь на этот раз.",
+    "expireText": "",
+    "saveText": "",
+    "durationTurns": 0,
+    "instantCost": {
+      "budget": -30
+    },
+    "effectType": "ENABLE_TELEMETRY",
+    "protectedStats": [],
+    "floorValues": {}
+  },
+  {
+    "id": "propaganda",
+    "characterId": "yupi_nakamura",
+    "characterName": "Юпи Накамура",
+    "characterRole": "Главный Редактор",
+    "portraitName": "portrait_yupi",
+    "title": "Пропаганда",
+    "pitchText": "Йо, шеф, может нам стоить пустить МАССОВЫЙ бум рекламы на всех каналах?",
+    "description": "На 30 ходов репутация не тратится при негативных выборах.",
+    "acceptLabel": "Конечно! Хороший пиар на дороге не валяется!",
+    "declineLabel": "Нет нужды, у нас с репутацией всё отлично.",
+    "expireText": "Срок контракта на рекламу кончился, на этом всё.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {},
+    "effectType": "PREVENT_LOSS",
+    "protectedStats": ["reputation"],
+    "floorValues": {}
+  },
+  {
+    "id": "nepotism",
+    "characterId": "oda_matsuyoshi",
+    "characterName": "Ода Мацуёши",
+    "characterRole": "Директор",
+    "portraitName": "portrait_oda",
+    "title": "Непотизм",
+    "pitchText": "Юнец, если ты согласен поддерживать меня и моих людей я буду обеспечивать тебя необходимыми деньгами, наше расположение ты тоже выиграешь.",
+    "description": "На 30 ходов бюджет и совет директоров не могут опуститься ниже 50.",
+    "acceptLabel": "Хорошо, я рад служить вам.",
+    "declineLabel": "Хорошее предложение, но я бы предпочел не выбирать одну сторону среди всех.",
+    "expireText": "Ода сделал что мог, но теперь всё будет как обычно.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "reputation": -10
+    },
+    "effectType": "STAT_FLOOR",
+    "protectedStats": [],
+    "floorValues": {
+      "budget": 50,
+      "boardofdirectors": 50
+    }
+  },
+  {
+    "id": "mass_surveillance",
+    "characterId": "lin_xiao_wei",
+    "characterName": "Линь Сяо Уэй",
+    "characterRole": "Глава Службы Разведки",
+    "portraitName": "portrait_lin",
+    "title": "Массовая Слежка",
+    "pitchText": "Босс, я предлагаю вам усилить слежку за корпорацией. Конечно, за такое вас любить не будут, но уверяю, безопасность будет на высоте!",
+    "description": "За -20 репутации на 30 ходов защищает безопасность от падения и удерживает команду не ниже 50.",
+    "acceptLabel": "Да, да, это стоящее вложение.",
+    "declineLabel": "Не хочу нарушать этичные нормы своих работников.",
+    "expireText": "Срок максимальной слежки иссяк, всё вернули на свои места.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "reputation": -20
+    },
+    "effectType": "PREVENT_LOSS_AND_FLOOR",
+    "protectedStats": ["security"],
+    "floorValues": {
+      "team": 50
+    }
+  },
+  {
+    "id": "bonus_payout",
+    "characterId": "josephine_jorge",
+    "characterName": "Джозефина Хорхе",
+    "characterRole": "Руководитель HR",
+    "portraitName": "portrait_josephine",
+    "title": "Премия",
+    "pitchText": "Шеф, может нам стоит выделить бюджет на премию для персонала? Это точно повысит их мораль!",
+    "description": "На 30 ходов команда не тратится при негативных выборах.",
+    "acceptLabel": "Хорошо, выделите средства на это.",
+    "declineLabel": "Наш бюджет не резиновый, есть вещи и получше.",
+    "expireText": "Работяги потратили свои премии, в общем-то всё.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "budget": -20
+    },
+    "effectType": "PREVENT_LOSS",
+    "protectedStats": ["team"],
+    "floorValues": {}
+  },
+  {
+    "id": "objection",
+    "characterId": "marcy_weinstein",
+    "characterName": "Марсий Вайнштейн",
+    "characterRole": "Главный Юрист",
+    "portraitName": "portrait_marcy",
+    "title": "OBJECTION!",
+    "pitchText": "Дорогой мой босс, таки за определенный вклад крейдов я буду рад ЛИЧНО защитить вас от любых невзгод!",
+    "description": "Один раз за забег спасает от проигрыша и стабилизирует шкалы.",
+    "acceptLabel": "Ай да хитрец, благо полезный! Деньги твои, адковат.",
+    "declineLabel": "Ну уж нет, я верю в свой план.",
+    "expireText": "",
+    "saveText": "Таки стоять, дорогие мои, у меня на руках есть доказательства не причастности нашего шефа к этим обстоятельствам!",
+    "durationTurns": -1,
+    "instantCost": {
+      "budget": -30
+    },
+    "effectType": "SAVE_FROM_DEFEAT",
+    "protectedStats": [],
+    "floorValues": {}
+  },
+  {
+    "id": "nomad_escort",
+    "characterId": "timur_khan",
+    "characterName": "Тимур Хан",
+    "characterRole": "Директор по Логистике",
+    "portraitName": "portrait_timur",
+    "title": "Кочевое Сопровождение",
+    "pitchText": "Хей, босс, если есть нужда я попрошу своих кочевых братьев сопровождать наши конвои через пустоши. Им всего-то нужны будут деньги на топливо и патроны в случае чего.",
+    "description": "За -10 бюджета и -10 совета директоров на 30 ходов удерживает безопасность, бюджет и команду не ниже 25.",
+    "acceptLabel": "Полезное вложение, да, я доверюсь им. Делай звонки.",
+    "declineLabel": "Не стоит утруждаться, наша охрана сдержит любые проблемы.",
+    "expireText": "Кочевники выполнили свою задачу, но увы, им пришлось покинуть окрестности города.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "budget": -10,
+      "boardofdirectors": -10
+    },
+    "effectType": "STAT_FLOOR",
+    "protectedStats": [],
+    "floorValues": {
+      "security": 25,
+      "budget": 25,
+      "team": 25
+    }
+  },
+  {
+    "id": "appeasement",
+    "characterId": "heidi_anticorp",
+    "characterName": "Хейди",
+    "characterRole": "АнтиКорп",
+    "portraitName": "portrait_heidi",
+    "title": "Ублажение",
+    "pitchText": "Если вы согласитесь уменьшить позиции вашего совета директоров, так уж и быть, мы будем вести протесты ЗА вашу корпу, а не против нее.",
+    "description": "За -40 совета директоров на 30 ходов защищает репутацию от падения и удерживает бюджет и команду не ниже 50.",
+    "acceptLabel": "О как, ну хорошо, хорошо. Будь по твоему.",
+    "declineLabel": "Это какая-то лажа, я тебе не верю.",
+    "expireText": "Ну что-же, активисты сделали что смогли, на этом всё.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "boardofdirectors": -40
+    },
+    "effectType": "PREVENT_LOSS_AND_FLOOR",
+    "protectedStats": ["reputation"],
+    "floorValues": {
+      "budget": 50,
+      "team": 50
+    }
+  },
+  {
+    "id": "cyberboom",
+    "characterId": "fixer_amadeus",
+    "characterName": "Амадей",
+    "characterRole": "Фиксер",
+    "portraitName": "portrait_amadeus",
+    "title": "Кибербум",
+    "pitchText": "Приятель, предложу тебе помощь удержании всех твоих ресурсов, правда твоим боссам это не понравится.",
+    "description": "Не даёт всем показателям упасть ниже 25, за счёт падения доверия директоров.",
+    "acceptLabel": "Хм, стоящее вложение. Ладно, ладно, давай.",
+    "declineLabel": "Да нет, не стоит, это будет слишком плохо для меня.",
+    "expireText": "Фиксер сделал что мог, но и его ресурсы не бесконечны.",
+    "saveText": "",
+    "durationTurns": 30,
+    "instantCost": {
+      "boardofdirectors": -40
+    },
+    "effectType": "STAT_FLOOR",
+    "floorValues": {
+      "budget": 25,
+      "team": 25,
+      "security": 25,
+      "reputation": 25
+    }
+  }
+]

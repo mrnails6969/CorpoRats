@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="16dp">
+
+    <!-- Верхняя часть вертикальной ветви дерева -->
+    <View
+        android:id="@+id/lineTop"
+        android:layout_width="3dp"
+        android:layout_height="24dp"
+        android:background="@color/stat_bar_purple"
+        app:layout_constraintEnd_toEndOf="@id/nodeAvatarFrame"
+        app:layout_constraintStart_toStartOf="@id/nodeAvatarFrame"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Узел дерева: место под 2D-портрет директора -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/nodeAvatarFrame"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        app:cardBackgroundColor="#1E182E"
+        app:cardCornerRadius="28dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/lineTop"
+        app:strokeColor="@color/neon_cyan"
+        app:strokeWidth="2dp">
+
+        <ImageView
+            android:id="@+id/ivDirectorPortrait"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Портрет директора"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_myplaces"
+            app:tint="@color/neon_cyan" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Нижняя часть вертикальной ветви до следующего преемника -->
+    <View
+        android:id="@+id/lineBottom"
+        android:layout_width="3dp"
+        android:layout_height="0dp"
+        android:background="@color/stat_bar_purple"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/nodeAvatarFrame"
+        app:layout_constraintStart_toStartOf="@id/nodeAvatarFrame"
+        app:layout_constraintTop_toBottomOf="@id/nodeAvatarFrame" />
+
+    <!-- Горизонтальная отводка от ствола к карточке директора -->
+    <View
+        android:id="@+id/lineBranch"
+        android:layout_width="16dp"
+        android:layout_height="2dp"
+        android:background="@color/neon_cyan"
+        app:layout_constraintBottom_toBottomOf="@id/nodeAvatarFrame"
+        app:layout_constraintStart_toEndOf="@id/nodeAvatarFrame"
+        app:layout_constraintTop_toTopOf="@id/nodeAvatarFrame" />
+
+    <!-- Карточка с данными правления -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardDirectorInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        app:cardBackgroundColor="#171324"
+        app:cardCornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lineBranch"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="#31274A"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvGenerationAndTurns"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CEO #1 • Продержался: 14 ходов"
+                android:textColor="@color/neon_cyan"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDirectorName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Кай Кросс «Архитектор»"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEndReasonTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Смещён советом директоров"
+                android:textColor="@color/neon_pink"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvEndReasonDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Совет директоров потерял терпение и аннулировал ваш контракт."
+                android:textColor="#C5C0D8"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
